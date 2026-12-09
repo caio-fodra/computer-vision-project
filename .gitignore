@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+
+# Generated locally: datasets and trained models (see README)
+data/
+models/
+*.joblib
