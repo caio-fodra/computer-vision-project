@@ -8,6 +8,15 @@ Real-time hand sign recognition with OpenCV, MediaPipe Hands, and a custom landm
 
 </div>
 
+<!--
+GIF da demonstração, 10 a 15 s, com python main.py:
+1. formar uma palavra curta com sinais estáveis (por exemplo L, U, A)
+2. juntar polegar e indicador para inserir um espaço
+3. mostrar as duas mãos para limpar o texto
+Enquadrar só as mãos, com fundo neutro e boa luz. Salvar em docs/demo.gif e trocar este bloco por:
+![Hand sign recognition demo](docs/demo.gif)
+-->
+
 ---
 
 ## Overview
